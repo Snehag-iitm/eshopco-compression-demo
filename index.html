@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>eShopCo Image Compression Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      color: #2c3e50;
+    }
+    .images {
+      display: flex;
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .images img {
+      max-width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+    code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    .note {
+      background: #eef6ff;
+      border-left: 4px solid #0074d9;
+      padding: 10px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>eShopCo Image Compression Demo</h1>
+
+  <p>
+    This project demonstrates how <strong>eShopCo</strong> can compress product images 
+    using Python and Pillow, reducing them to <em>under 400 bytes</em> while 
+    maintaining lossless quality. 🚀
+  </p>
+
+  <h2>Original vs. Compressed</h2>
+  <div class="images">
+    <div>
+      <p><strong>Original PNG</strong></p>
+      <img src="download.png" alt="Original PNG">
+    </div>
+    <div>
+      <p><strong>Compressed WebP (270 bytes)</strong></p>
+      <img src="download.webp" alt="Compressed WebP">
+    </div>
+  </div>
+
+  <h2>Python Code Used</h2>
+  <pre><code class="language-python">
+from PIL import Image
+import os
+
+img = Image.open("download.png")
+img.save("download.webp", "WEBP", lossless=True)
+
+print("Compressed size:", os.path.getsize("download.webp"), "bytes")
+  </code></pre>
+
+  <div class="note">
+    ✅ Output: <code>Compressed size: 270 bytes</code>
+  </div>
+
+  <h2>Why It Matters</h2>
+  <ul>
+    <li>⚡ 30% faster page load times</li>
+    <li>📈 Improved search ranking</li>
+    <li>💸 Reduced bandwidth costs</li>
+  </ul>
+
+  <p>
+    Learn more about <a href="https://pillow.readthedocs.io/en/stable/">Pillow (Python Imaging Library)</a>.
+  </p>
+</body>
+</html>
